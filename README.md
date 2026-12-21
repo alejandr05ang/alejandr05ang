@@ -1,6 +1,11 @@
 <p align="center">
-  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="saludo" /><br/>
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=800&lines=Hola%2C+soy+Edwin+Alejandro+Angamarca;Ciencia+de+datos+%E2%80%A2+NLP+%E2%80%A2+Inteligencia+tecnol%C3%B3gica;Presidente+IEEE+Computer+Society+UPS+Cuenca;Los+datos+no+hablan+solos%3A+hay+que+preguntarles+%F0%9F%93%8A" alt="typing banner" />
+  <img src="assets/banner.svg" width="100%" alt="Dos manos en puntos, como en La creación de Adán, intercambiando datos dentro de una ventana retro" />
+</p>
+
+<h2 align="center">Hola, soy Edwin Alejandro Angamarca</h2>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=800&lines=Ciencia+de+datos+%E2%80%A2+NLP+%E2%80%A2+Inteligencia+tecnol%C3%B3gica;Presidente+IEEE+Computer+Society+UPS+Cuenca;Los+datos+no+hablan+solos%3A+hay+que+preguntarles+%F0%9F%93%8A" alt="typing banner" />
 </p>
 
 <p align="center">
@@ -13,11 +18,7 @@
   <img src="https://komarev.com/ghpvc/?username=alejandr05ang&color=a78bfa&style=flat-square&label=Visitas+al+perfil" alt="visitas al perfil" />
 </p>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="" />
-
-## 📊 Sobre mí
-
-<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="programando" />
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Bar%20Chart.webp" width="30" alt="" /> Sobre mí
 
 - 👋 Soy **Edwin Alejandro Angamarca Avendaño**, desarrollador ecuatoriano de la ciudad de **Cuenca** 🇪🇨.
 - 🎓 Estudiante de **Ingeniería en Ciencias de la Computación** en la **Universidad Politécnica Salesiana**, sede Cuenca.
@@ -26,11 +27,11 @@
 - 🔌 En mis ratos libres, **electrónica embebida** con ESP32.
 - 👨‍🏫 Me gusta enseñar: diseño talleres y herramientas para que otros aprendan a programar.
 
-## 🎯 Misión
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Light%20Bulb.webp" width="30" alt="" /> Misión
 
 Convertir datos dispersos en respuestas claras que una persona pueda usar para decidir, con cada afirmación respaldada por su fuente.
 
-## 🏆 IEEE y comunidad
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Trophy.webp" width="30" alt="" /> IEEE y comunidad
 
 - 🏛️ **Presidente** de IEEE Computer Society UPS Cuenca (2026)
 - 🌎 **Embajador TechX Región 9**: IEEE Computer Society SYP para Latinoamérica y el Caribe (2026)
@@ -38,7 +39,7 @@ Convertir datos dispersos en respuestas claras que una persona pueda usar para d
 - 🎤 **Embajador de IEEEXtreme 19.0** en la UPS y ponente en sesiones preparatorias (2025)
 - 🌱 Participante en **Acción Climática Juvenil Amor por Cuenca**, con el GAD de Cuenca
 
-## 🛠️ Tech Stack
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Toolbox.webp" width="30" alt="" /> Tech Stack
 
 **Datos e IA**
 
@@ -62,9 +63,7 @@ Convertir datos dispersos en respuestas claras que una persona pueda usar para d
   <img src="https://skillicons.dev/icons?i=cpp,opencv,arduino,linux,git&theme=dark" />
 </p>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="" />
-
-## 🚀 Proyectos destacados
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Travel%20and%20Places/Rocket.webp" width="30" alt="" /> Proyectos destacados
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
@@ -86,24 +85,20 @@ Convertir datos dispersos en respuestas claras que una persona pueda usar para d
 
 </details>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="" />
-
-## 📈 Stats
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Chart%20Increasing.webp" width="30" alt="" /> Stats
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/alejandr05ang/alejandr05ang/main/metrics.svg" alt="métricas de GitHub" />
 </p>
 
-## 📫 Contacto
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Incoming%20Envelope.webp" width="30" alt="" /> Contacto
 
 - 💼 LinkedIn: [Edwin Angamarca](https://www.linkedin.com/in/edwin-angamarca-5704a2355/)
 - 📸 Instagram: [@alejandr05ang](https://www.instagram.com/alejandr05ang/)
 - 🏛️ Capítulo: [@cs.ieee.ups.cuenca](https://www.instagram.com/cs.ieee.ups.cuenca/)
 <!-- - ✉️ Email: tu-correo@ejemplo.com -->
 
-<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="" />
-
-## 🎲 Fun facts
+## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Video%20Game.webp" width="30" alt="" /> Fun facts
 
 - 🍎 Si existe una pantalla, *Bad Apple!!* se puede reproducir en ella.
 - 🧠 "Primero la fuente, después la conclusión."
