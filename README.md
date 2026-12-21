@@ -41,55 +41,58 @@ Convertir datos dispersos en respuestas claras que una persona pueda usar para d
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Toolbox.webp" width="30" alt="" /> Tech Stack
 
-**Datos e IA**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,pytorch,fastapi&theme=dark" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" height="48" />
-  <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" height="48" />
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" height="48" />
-  <img src="https://img.shields.io/badge/Qiskit-6929C4?style=for-the-badge&logo=qiskit&logoColor=white" height="48" />
-</p>
-
-**Web, backend e infraestructura**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,vite,ts,js,java,spring,postgres,supabase,firebase,redis,docker,kubernetes,githubactions,nginx,grafana,prometheus&theme=dark" />
-</p>
-
-**Visión y embebidos**
-
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=cpp,opencv,arduino,linux,git&theme=dark" />
-</p>
+<table align="center">
+  <tr>
+    <th>Datos e IA</th>
+    <th>Web y backend</th>
+    <th>Infraestructura</th>
+    <th>Visión y embebidos</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top">
+      <img src="https://skillicons.dev/icons?theme=dark&perline=3&i=python,pytorch,fastapi" width="150" /><br/><br/>
+      <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" height="22" /><br/>
+      <img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" height="22" /><br/>
+      <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" height="22" /><br/>
+      <img src="https://img.shields.io/badge/Qiskit-6929C4?style=flat-square&logo=qiskit&logoColor=white" height="22" />
+    </td>
+    <td align="center" valign="top"><img src="https://skillicons.dev/icons?theme=dark&perline=3&i=react,vite,ts,js,java,spring,postgres,supabase,firebase" width="150" /></td>
+    <td align="center" valign="top"><img src="https://skillicons.dev/icons?theme=dark&perline=3&i=docker,kubernetes,githubactions,nginx,redis,grafana,prometheus" width="150" /></td>
+    <td align="center" valign="top"><img src="https://skillicons.dev/icons?theme=dark&perline=3&i=cpp,opencv,arduino,linux,git" width="150" /></td>
+  </tr>
+</table>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Travel%20and%20Places/Rocket.webp" width="30" alt="" /> Proyectos destacados
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
-| 🔭 **SVT · Sistema de Vigilancia Tecnológica** *(privado)* | Plataforma de inteligencia académica de la UPS: dado un tema de investigación, cruza OpenAlex, ORCID y patentes, y responde en lenguaje natural con fuente para cada afirmación | FastAPI · LangGraph · React · Docker |
-| 🛡️ [modelo_deteccion_phishing](https://github.com/alejandr05ang/modelo_deteccion_phishing) | Clasificador de correos de phishing con un Transformer multilingüe (DistilBERT), umbral calibrado, verificación DKIM y cola de revisión humana | PyTorch · Hugging Face · FastAPI |
-| ⚛️ [factorizacion_numeros_semiprimos](https://github.com/alejandr05ang/factorizacion_numeros_semiprimos) | Código y dataset (22.470 ejecuciones) del artículo *Empirical Success and Cumulative Repetition Risk in a Shor-Inspired Factorization Simulation* | Qiskit · Jupyter · estadística |
-| 🎨 [bad-apple-oil-painting-opencl](https://github.com/alejandr05ang/bad-apple-oil-painting-opencl) | Pintura al óleo en tiempo real sobre la cámara, guiada por *Bad Apple!!*; compara CPU contra GPU en escritorio y Android | C++ · OpenCV · OpenCL |
-| 👨‍🏫 [yo-no-lo-programe-en-html](https://github.com/alejandr05ang/yo-no-lo-programe-en-html) | Plataforma de un taller de programación para principiantes, [en producción](https://tutorias-de-verano.web.app) | TypeScript · FastAPI · Supabase |
-| ☸️ [mas-alla-del-localhost-main](https://github.com/alejandr05ang/mas-alla-del-localhost-main) | API distribuida migrada a Kubernetes, con balanceo Nginx, caché Redis y observabilidad con Prometheus y Grafana | FastAPI · Kubernetes · Redis |
-| 🍡 [dasai_mochi_servidor](https://github.com/alejandr05ang/dasai_mochi_servidor) | Asistente de voz IoT: un ESP32 graba audio y un servidor lo transcribe | C++ · ESP32 · Python |
+| **SVT · Sistema de Vigilancia Tecnológica** *(privado)* | Plataforma de inteligencia académica de la UPS: dado un tema de investigación, cruza OpenAlex, ORCID y patentes, y responde en lenguaje natural con fuente para cada afirmación | FastAPI · LangGraph · React · Docker |
+| [modelo_deteccion_phishing](https://github.com/alejandr05ang/modelo_deteccion_phishing) | Clasificador de correos de phishing con un Transformer multilingüe (DistilBERT), umbral calibrado, verificación DKIM y cola de revisión humana | PyTorch · Hugging Face · FastAPI |
+| [factorizacion_numeros_semiprimos](https://github.com/alejandr05ang/factorizacion_numeros_semiprimos) | Código y dataset (22.470 ejecuciones) del artículo *Empirical Success and Cumulative Repetition Risk in a Shor-Inspired Factorization Simulation* | Qiskit · Jupyter · estadística |
+| [bad-apple-oil-painting-opencl](https://github.com/alejandr05ang/bad-apple-oil-painting-opencl) | Pintura al óleo en tiempo real sobre la cámara, guiada por *Bad Apple!!*; compara CPU contra GPU en escritorio y Android | C++ · OpenCV · OpenCL |
+| [yo-no-lo-programe-en-html](https://github.com/alejandr05ang/yo-no-lo-programe-en-html) | Plataforma de un taller de programación para principiantes, [en producción](https://tutorias-de-verano.web.app) | TypeScript · FastAPI · Supabase |
+| [mas-alla-del-localhost-main](https://github.com/alejandr05ang/mas-alla-del-localhost-main) | API distribuida migrada a Kubernetes, con balanceo Nginx, caché Redis y observabilidad con Prometheus y Grafana | FastAPI · Kubernetes · Redis |
+| [dasai_mochi_servidor](https://github.com/alejandr05ang/dasai_mochi_servidor) | Asistente de voz IoT: un ESP32 graba audio y un servidor lo transcribe | C++ · ESP32 · Python |
 
 <details>
 <summary>Más proyectos</summary>
 
-- 🔐 [descrifrando_cifrado_cesar](https://github.com/alejandr05ang/descrifrando_cifrado_cesar): *La Máquina Enigmática*, para descubrir el cifrado César jugando ([demo](https://la-maquina-enigmatica.netlify.app))
-- 🚢 [practica-ci-cd](https://github.com/alejandr05ang/practica-ci-cd): CI/CD con GitHub Actions, escaneo con Trivy y despliegue Blue-Green en Kubernetes
-- 🎄 [navidad_2025](https://github.com/alejandr05ang/navidad_2025): tarjeta navideña interactiva ([en vivo](https://felinavidad2025.netlify.app/))
-- ⭕ [tictactoe_storage](https://github.com/alejandr05ang/tictactoe_storage): tres en raya con historial de partidas, filtros y exportación a JSON
+- [descrifrando_cifrado_cesar](https://github.com/alejandr05ang/descrifrando_cifrado_cesar): *La Máquina Enigmática*, para descubrir el cifrado César jugando ([demo](https://la-maquina-enigmatica.netlify.app))
+- [practica-ci-cd](https://github.com/alejandr05ang/practica-ci-cd): CI/CD con GitHub Actions, escaneo con Trivy y despliegue Blue-Green en Kubernetes
+- [navidad_2025](https://github.com/alejandr05ang/navidad_2025): tarjeta navideña interactiva ([en vivo](https://felinavidad2025.netlify.app/))
+- [tictactoe_storage](https://github.com/alejandr05ang/tictactoe_storage): tres en raya con historial de partidas, filtros y exportación a JSON
 
 </details>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Chart%20Increasing.webp" width="30" alt="" /> Stats
 
+<details>
+<summary>Ver mis estadísticas de GitHub</summary>
+<br/>
 <p align="center">
   <img src="https://raw.githubusercontent.com/alejandr05ang/alejandr05ang/main/metrics.svg" alt="métricas de GitHub" />
 </p>
+</details>
 
 ## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Objects/Incoming%20Envelope.webp" width="30" alt="" /> Contacto
 
@@ -98,13 +101,17 @@ Convertir datos dispersos en respuestas claras que una persona pueda usar para d
 - 🏛️ Capítulo: [@cs.ieee.ups.cuenca](https://www.instagram.com/cs.ieee.ups.cuenca/)
 <!-- - ✉️ Email: tu-correo@ejemplo.com -->
 
-## <img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Telegram-Animated-Emojis/main/Activity/Video%20Game.webp" width="30" alt="" /> Fun facts
+## <img src="https://media.giphy.com/media/mGcNjsfWAjY5AEZNw6/giphy.gif" height="30" alt="" /> Fun facts
 
 - 🍎 Si existe una pantalla, *Bad Apple!!* se puede reproducir en ella.
 - 🧠 "Primero la fuente, después la conclusión."
 
 <p align="center">
   <sub>✍️ Escribe algo bonito en mi <a href="https://github.com/alejandr05ang/alejandr05ang/issues/new?title=Libro+de+visitas&body=%C2%A1Hola!+">libro de visitas</a> · ¡Que tengas un buen día! 🙂</sub>
+</p>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/226127923-0e8b7792-7b3c-462b-951b-63c96ba1a5af.gif" width="140" alt="gatito pixelado" />
 </p>
 
 <p align="center">
