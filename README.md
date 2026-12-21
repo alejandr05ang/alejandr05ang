@@ -1,8 +1,23 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=650&lines=Hola%2C+soy+Edwin+Alejandro+Angamarca;Ciencia+de+datos+%E2%80%A2+NLP+%E2%80%A2+Inteligencia+tecnol%C3%B3gica;Presidente+IEEE+Computer+Society+UPS+Cuenca;Los+datos+no+hablan+solos%3A+hay+que+preguntarles+%F0%9F%93%8A" alt="typing banner" />
+  <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28" alt="saludo" /><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&width=800&lines=Hola%2C+soy+Edwin+Alejandro+Angamarca;Ciencia+de+datos+%E2%80%A2+NLP+%E2%80%A2+Inteligencia+tecnol%C3%B3gica;Presidente+IEEE+Computer+Society+UPS+Cuenca;Los+datos+no+hablan+solos%3A+hay+que+preguntarles+%F0%9F%93%8A" alt="typing banner" />
 </p>
 
+<p align="center">
+  <a href="https://www.linkedin.com/in/edwin-angamarca-5704a2355/"><img src="https://skillicons.dev/icons?i=linkedin" height="36" alt="LinkedIn" /></a>&nbsp;
+  <a href="https://www.instagram.com/alejandr05ang/"><img src="https://skillicons.dev/icons?i=instagram" height="36" alt="Instagram" /></a>&nbsp;
+  <a href="https://github.com/alejandr05ang"><img src="https://skillicons.dev/icons?i=github" height="36" alt="GitHub" /></a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=alejandr05ang&color=a78bfa&style=flat-square&label=Visitas+al+perfil" alt="visitas al perfil" />
+</p>
+
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="" />
+
 ## 📊 Sobre mí
+
+<img align="right" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" alt="programando" />
 
 - 👋 Soy **Edwin Alejandro Angamarca Avendaño**, desarrollador ecuatoriano de la ciudad de **Cuenca** 🇪🇨.
 - 🎓 Estudiante de **Ingeniería en Ciencias de la Computación** en la **Universidad Politécnica Salesiana**, sede Cuenca.
@@ -47,6 +62,8 @@ Convertir datos dispersos en respuestas claras que una persona pueda usar para d
   <img src="https://skillicons.dev/icons?i=cpp,opencv,arduino,linux,git&theme=dark" />
 </p>
 
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="" />
+
 ## 🚀 Proyectos destacados
 
 | Proyecto | Qué es | Stack |
@@ -69,14 +86,12 @@ Convertir datos dispersos en respuestas claras que una persona pueda usar para d
 
 </details>
 
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="" />
+
 ## 📈 Stats
 
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=alejandr05ang&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=alejandr05ang&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=alejandr05ang&theme=tokyonight&hide_border=true" />
+<p align="center">
+  <img src="https://raw.githubusercontent.com/alejandr05ang/alejandr05ang/main/metrics.svg" alt="métricas de GitHub" />
 </p>
 
 ## 📫 Contacto
@@ -86,7 +101,19 @@ Convertir datos dispersos en respuestas claras que una persona pueda usar para d
 - 🏛️ Capítulo: [@cs.ieee.ups.cuenca](https://www.instagram.com/cs.ieee.ups.cuenca/)
 <!-- - ✉️ Email: tu-correo@ejemplo.com -->
 
+<img src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="100%" alt="" />
+
 ## 🎲 Fun facts
 
 - 🍎 Si existe una pantalla, *Bad Apple!!* se puede reproducir en ella.
 - 🧠 "Primero la fuente, después la conclusión."
+
+<p align="center">
+  <sub>✍️ Escribe algo bonito en mi <a href="https://github.com/alejandr05ang/alejandr05ang/issues/new?title=Libro+de+visitas&body=%C2%A1Hola!+">libro de visitas</a> · ¡Que tengas un buen día! 🙂</sub>
+</p>
+
+<p align="center">
+  <img src="assets/retro/bestwithmie.gif" alt="Mejor visto con Internet Explorer" />
+  <img src="assets/retro/best_viewed_with_eyes.gif" alt="Mejor visto con los ojos" />
+  <img src="assets/retro/anyie_anim.gif" alt="Cualquier navegador" />
+</p>
